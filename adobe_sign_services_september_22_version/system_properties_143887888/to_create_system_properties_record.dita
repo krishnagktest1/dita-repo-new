@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="to_create_system_properties_record_ca9e19">
+  <title>To create system properties record</title>
+  <prolog>
+    <author type="creator">Gunjan Kabra</author>
+    <critdates>
+      <created date="Mar 09, 2021"/>
+      <revised modified="Mar 09, 2021"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to <b>Setup &gt; Build &gt; Develop &gt; Custom Settings</b> and click <b>Manage</b> for Apttus-Adobe eSignature Properties.</cmd>
+      </step>
+      <step>
+        <cmd>Click <b>New</b>.</cmd>
+      </step>
+      <step>
+        <cmd>Enter the <b>Name</b> as System Properties.</cmd>
+      </step>
+      <step>
+        <cmd>Select the <b>Force Selections</b> checkbox if you want to force your users to select Attachment(s) and a Template when available while sending a document for eSignature. </cmd>
+      </step>
+      <step>
+        <cmd>Click <b>Save</b>. </cmd>
+      </step>
+    </steps>
+    <result>
+      <p>The following managed properties are used throughout this document.</p>
+      <table>
+        <tgroup cols="2">
+          <colspec colname="col1"/>
+          <colspec colname="col2"/>
+          <thead>
+            <row>
+              <entry namest="col1" nameend="col2">
+                <p>Setup &gt; Build &gt; Develop &gt; Custom Settings &gt; Apttus-Adobe eSignature Properties &gt; System Properties</p>
+              </entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>
+                <p>Name</p>
+              </entry>
+              <entry>
+                <p>Description</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>
+                  <b>Force Selections</b>
+                </p>
+              </entry>
+              <entry>
+                <p>Select this option if you want to force your users to select Attachment(s) and a Template when available while sending a document for eSignature.If checked, the system throws an error if the user does not select attachment(s) and a template, when available.If unchecked, the system does not throw any error, even if the user does not select the template, when available.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p><b>Don't Copy Signed Documents</b>(For Conga CLM and Conga CPQ)</p>
+              </entry>
+              <entry>
+                <p>Select this option if you do not want the system to copy your signed documents from Adobe to Agreement or Quote/Proposal record.If checked, the system will not copy your signed documents from Adobe to Agreement or Quote/Proposal record. And, the system will update the record's Activity History and the Status.If unchecked, the system will copy your signed documents from Adobe to Agreement or Quote/Proposal record.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p><b>Hide Related Agreement Selection</b>(For Conga CLM)</p>
+              </entry>
+              <entry>
+                <p>Select this option if you want to hide the option for Related Agreement Selection.If checked, the users will not see the Related/Child/Parent/Sibling agreements on the Select Attachment user interface.If unchecked, the users will see the Related/Child/Parent/Sibling Agreements on the Select Attachment user interface.</p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p><b>Update Related Agreements</b>(For Conga CLM)</p>
+              </entry>
+              <entry>
+                <p>Select this checkbox if you want to update the Agreement Status of all Related Agreements.If checked the status of Related/Child/Parent/Sibling agreements will be updated if they are selected while sending for eSignature. Also, the signed documents will be returned back to the respective Related/Child/Parent/Sibling agreements. If unchecked, the status of only the Primary Agreement will be updated and signed documents will be returned back to the Primary Agreement only. <b>Note:</b> If you select Update Related Agreements checkbox, you must select Don't Copy Signed Documents checkbox to avoid redundant documents through product trigger. If you want to ensure that the signed agreements are returned back to their respective records, you must add custom code in your org. For more information on returning back signed agreements, refer to <xref href="https://documentation.conga.com/display/ESIGN/.Selecting+Attachments+and+Templates+vSpring-21" scope="external" format="html">Selecting Attachments and Templates</xref>. </p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>
+                  <b>Bypass Sharing</b>
+                </p>
+              </entry>
+              <entry>
+                <p>Select this checkbox to bypass the Org Sharing Settings set for <b>Agreement Template</b> object. If you select this checkbox, all the agreement templates are made available to the logged-in user to select while sending an agreement for eSignature. If you do not select this checkbox, the availability of templates is based on the access setting specified in the Org Sharing Settings for <b>Agreement Template</b> object. </p>
+              </entry>
+            </row>
+            <row>
+              <entry>
+                <p>
+                  <b>Enable Template Filtering</b>
+                </p>
+              </entry>
+              <entry>
+                <p>Select this checkbox to filter the templates according to the Agreement Type while sending an agreement for eSignature.If you select this checkbox, the template selection list includes the templates for which the template's Agreement Type matches with the Record Type of the selected agreement record.</p>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </result>
+  </taskbody>
+</task>
