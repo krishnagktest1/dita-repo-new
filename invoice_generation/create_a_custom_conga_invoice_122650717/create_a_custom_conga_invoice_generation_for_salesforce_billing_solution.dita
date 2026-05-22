@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="create_a_custom_conga_invoice_generation_for_salesforce_billing_solution_33d48e">
+  <title>Create a Custom Conga Invoice Generation for Salesforce Billing Solution</title>
+  <shortdesc>If you want to create a custom Conga Invoice Automation for Salesforce Quote to Cash solution (or tweak the Starter Pack solution), you can do so…</shortdesc>
+  <prolog>
+    <author type="creator">Unknown User (sapatel)</author>
+    <critdates>
+      <created date="Jun 15, 2021"/>
+      <revised modified="Jun 15, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>If you want to create a custom Conga Invoice Automation for Salesforce Quote to Cash solution (or tweak the Starter Pack solution), you can do so from the Conga Solutions tab using the Conga Solution Manager.</p>
+  </conbody>
+</concept>

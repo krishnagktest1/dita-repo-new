@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="conga_invoice_generation_features_and_functionality_627a31">
+  <title>Conga Invoice Generation Features and Functionality</title>
+  <shortdesc>Conga Invoice Generation for Salesforce Billing includes all of the features and functionality of Conga Composer with the following exceptions:</shortdesc>
+  <prolog>
+    <author type="creator">Unknown User (sapatel)</author>
+    <critdates>
+      <created date="Jan 04, 2021"/>
+      <revised modified="Jan 04, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Conga Invoice Generation for Salesforce Billing includes all of the features and functionality of Conga Composer with the following exceptions:</p>
+    <ul>
+      <li>Customers can only generate documents from the objects within the Salesforce Billing installed package (those with the blng prefix).</li>
+      <li>Word and HTML Email are the only supported template types.</li>
+      <li>Email and PDF are the only output file types.</li>
+      <li>Up to 1,000 free invoices per month. Additional service events can be purchased.</li>
+      <li>Product support is provided by Salesforce CPQ (not Conga directly),</li>
+      <li>The output document will include "Powered by Conga" in red letters, in the document footer</li>
+    </ul>
+  </conbody>
+</concept>

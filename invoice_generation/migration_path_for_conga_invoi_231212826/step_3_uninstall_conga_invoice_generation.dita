@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="step_3_uninstall_conga_invoice_generation_6ab78f">
+  <title>Step 3: Uninstall Conga Invoice Generation</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 02, 2023"/>
+      <revised modified="Oct 02, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to Salesforce Setup &gt; Apps &gt; Packaging &gt; Installed Packages. Find the CIG package and click the Uninstall link. </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

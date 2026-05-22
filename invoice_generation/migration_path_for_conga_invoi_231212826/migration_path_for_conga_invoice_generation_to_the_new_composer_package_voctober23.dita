@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="migration_path_for_conga_invoice_generation_to_the_new_composer_package_voctober23_56b339">
+  <title>Migration Path for Conga Invoice Generation to the New Composer Package vOctober-23</title>
+  <shortdesc>The following is a list of steps for migrating a Salesforce org that is currently using CIG package and does not yet have the Conga Composer Package…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 02, 2023"/>
+      <revised modified="Oct 02, 2023"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>The following is a list of steps for migrating a Salesforce org that is currently using CIG package and does not yet have the Conga Composer Package installed.</p>
+    <p>To begin the migration process and install the Composer Package, you must first uninstall the CIG package. Before uninstalling, it is important that you collect and store all current Conga Solutions, Conga Queries, and Conga Templates on your local desktop. These will have to be recreated and modified to be used in the newly installed Composer Package. It is also necessary to collect and store all users that are assigned permission sets associated with the CIG packages, as these permissions sets will also have to be removed from the users for a successful uninstall. They will need to be reassigned to those users once the Composer Package is successfully installed.</p>
+  </conbody>
+</concept>

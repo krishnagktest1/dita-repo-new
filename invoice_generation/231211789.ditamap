@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-create_a_custom_conga_invoice_generation_salesforce_revenue_cloud_for_salesforce_billing_solution">
+  <title>Create a Custom Conga Invoice Generation: Salesforce Revenue Cloud for Salesforce Billing Solution</title>
+  <topicref href="231211789/create_a_custom_conga_invoice_generation_salesforce_revenue_cloud_for_salesforce_billing_solution_voctober23.dita" type="concept" navtitle="Create a Custom Conga Invoice Generation: Salesforce Revenue Cloud for Salesforce Billing Solution vOctober-23"/>
+  <topicref href="231211789/create_your_own_document_generation_solution.dita" type="concept" navtitle="Create Your Own Document Generation Solution"/>
+  <topicref href="231211789/create_documents_in_batches.dita" type="concept" navtitle="Create Documents in Batches"/>
+  <topicref href="231211789/automate_with_conga_trigger.dita" type="concept" navtitle="Automate with Conga Trigger"/>
+  <topicref href="231211789/limitations.dita" type="concept" navtitle="Limitations"/>
+</map>
