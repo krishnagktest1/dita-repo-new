@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="step_1_export_cig_templates_queries_and_solutions_d7c9b5">
+  <title>Step 1: Export CIG Templates, Queries and Solutions</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 02, 2023"/>
+      <revised modified="Oct 02, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to Conga Templates and download your Template documents and files to your local desktop. 
+Optionally, if you have many templates, you may use the Salesforce Data Export feature to copy your files to your local machine. However, this does not filter your templates </cmd>
+      </step>
+      <step>
+        <cmd>Go to Conga Queries, copy the SOQL statement of each query and save it to a text or word file to your local desktop.</cmd>
+      </step>
+      <step>
+        <cmd>Go to Conga Solutions, click into each solution and click Export Solution. In the new window, click the Download button and save the files to your local desktop. </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

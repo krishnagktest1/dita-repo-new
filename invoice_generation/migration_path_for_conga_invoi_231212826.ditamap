@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-migration_path_for_conga_invoice_generation_to_the_new_composer_package">
+  <title>Migration Path for Conga Invoice Generation to the New Composer Package</title>
+  <topicref href="migration_path_for_conga_invoi_231212826/migration_path_for_conga_invoice_generation_to_the_new_composer_package_voctober23.dita" type="concept" navtitle="Migration Path for Conga Invoice Generation to the New Composer Package vOctober-23">
+    <topicref href="migration_path_for_conga_invoi_231212826/step_1_export_cig_templates_queries_and_solutions.dita" type="task" navtitle="Step 1: Export CIG Templates, Queries and Solutions"/>
+    <topicref href="migration_path_for_conga_invoi_231212826/step_2_remove_permission_sets.dita" type="task" navtitle="Step 2: Remove Permission Sets"/>
+    <topicref href="migration_path_for_conga_invoi_231212826/step_3_uninstall_conga_invoice_generation.dita" type="task" navtitle="Step 3: Uninstall Conga Invoice Generation"/>
+    <topicref href="migration_path_for_conga_invoi_231212826/example.dita" type="topic" navtitle="Example"/>
+    <topicref href="migration_path_for_conga_invoi_231212826/step_4_install_composer.dita" type="concept" navtitle="Step 4: Install Composer"/>
+    <topicref href="migration_path_for_conga_invoi_231212826/example.dita" type="topic" navtitle="Example"/>
+    <topicref href="migration_path_for_conga_invoi_231212826/using_salesforce_data_loader_to_export_and_import_templates.dita" type="topic" navtitle="Using Salesforce Data Loader to Export and Import Templates:"/>
+    <topicref href="migration_path_for_conga_invoi_231212826/exporting_your_templates.dita" type="task" navtitle="Exporting your Templates"/>
+    <topicref href="migration_path_for_conga_invoi_231212826/import_your_templates_into_your_org.dita" type="task" navtitle="Import your Templates into your Org."/>
+    <topicref href="migration_path_for_conga_invoi_231212826/uploading_your_templates.dita" type="task" navtitle="Uploading your Templates"/>
+  </topicref>
+</map>

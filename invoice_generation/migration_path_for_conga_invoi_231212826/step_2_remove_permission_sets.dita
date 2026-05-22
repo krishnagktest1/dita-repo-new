@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="step_2_remove_permission_sets_d84ecf">
+  <title>Step 2: Remove Permission Sets</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 02, 2023"/>
+      <revised modified="Oct 02, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Go to Salesforce Setup &gt; Users &gt; Permission Sets. </cmd>
+      </step>
+      <step>
+        <cmd>Click the permission set CIQ Additional, click Manage Assignments, then select all users assigned to this permission set and click Remove Assignment. </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

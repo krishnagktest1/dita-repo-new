@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/reference.dtd">
+<reference id="whats_new_in_cig_documentation_vfebruary23_68cfe6">
+  <title>What's New in CIG Documentation vFebruary-23</title>
+  <shortdesc>This section covers all the changes in the documentation to support each release.</shortdesc>
+  <prolog>
+    <author type="creator">Sandip Patel</author>
+    <critdates>
+      <created date="Jan 31, 2023"/>
+      <revised modified="Jan 31, 2023"/>
+    </critdates>
+    <metadata>
+      <category>Release Notes</category>
+    </metadata>
+  </prolog>
+  <refbody>
+    <section>
+      <p>This section covers all the changes in the documentation to support each release.</p>
+    </section>
+    <section>
+      <p>
+        <b>February '23</b>
+      </p>
+      <table>
+        <tgroup cols="4">
+          <colspec colname="col1"/>
+          <colspec colname="col2"/>
+          <colspec colname="col3"/>
+          <colspec colname="col4"/>
+          <thead>
+            <row>
+              <entry>
+                <p>Document</p>
+              </entry>
+              <entry>
+                <p>Publication Date</p>
+              </entry>
+              <entry>
+                <p>Topic</p>
+              </entry>
+              <entry>
+                <p>Description</p>
+              </entry>
+            </row>
+          </thead>
+          <tbody>
+            <row>
+              <entry>
+                <p>February '23</p>
+              </entry>
+              <entry>
+                <p>
+</p>
+              </entry>
+              <entry>
+                <p>
+                  <xref href="https://documentation.conga.com/composer/latest/support-of-salesforce-api-version-with-composer-203491933.html" scope="external" format="html">Support of Salesforce API Version</xref>
+                </p>
+              </entry>
+              <entry>
+                <p>Updated the topic with information about the impact of Salesforce API Version Retirement on the Conga Invoice Generation custom button.</p>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </table>
+    </section>
+  </refbody>
+</reference>

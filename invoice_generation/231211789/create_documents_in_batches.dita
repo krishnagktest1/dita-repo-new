@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="create_documents_in_batches_46a27e">
+  <title>Create Documents in Batches</title>
+  <shortdesc>After deploying or creating your document generation process for Conga Invoice Generation, you can run that process in batches using Conga Batch.…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 28, 2023"/>
+      <revised modified="Sep 28, 2023"/>
+    </critdates>
+    <metadata>
+      <prodinfo>
+        <prodname>Create a Custom Conga Invoice Generation</prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>After deploying or creating your document generation process for Conga Invoice Generation, you can run that process in batches using Conga Batch. Read more about <xref href="https://documentation.conga.com/display/COMPOSER/.Conga+Batch+vWinter-20" scope="external" format="html">creating a Batch solution</xref>.</p>
+  </conbody>
+</concept>

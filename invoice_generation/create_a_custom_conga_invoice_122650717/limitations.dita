@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="limitations_9752a9">
+  <title>Limitations</title>
+  <shortdesc>Conga Invoice Generation for Salesforce Billing has the following limitations:</shortdesc>
+  <prolog>
+    <author type="creator">Unknown User (sapatel)</author>
+    <critdates>
+      <created date="Jun 15, 2021"/>
+      <revised modified="Jun 15, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Conga Invoice Generation for Salesforce Billing has the following limitations:</p>
+    <ul>
+      <li>Customers can only generate documents from the objects within the Salesforce Billing installed package (those with the <i>blng</i> prefix).</li>
+      <li>Word and HTML Email are the only supported template types.</li>
+      <li>Email and PDF are the only output file types.</li>
+      <li>Up to 1,000 invoices per month.</li>
+    </ul>
+  </conbody>
+</concept>

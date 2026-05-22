@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="automate_with_conga_trigger_b1913f">
+  <title>Automate with Conga Trigger</title>
+  <shortdesc>You can also use Conga Trigger to automate your Conga Invoice Generation for Salesforce Billing solutions. Read more aboutautomating with Conga…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Sep 28, 2023"/>
+      <revised modified="Sep 28, 2023"/>
+    </critdates>
+    <metadata>
+      <prodinfo>
+        <prodname>Create a Custom Conga Invoice Generation</prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>You can also use Conga Trigger to automate your Conga Invoice Generation for Salesforce Billing solutions. Read more about <xref href="https://documentation.conga.com/display/COMPOSER/.Conga+Trigger+vWinter-20" scope="external" format="html">automating with Conga Trigger</xref>.</p>
+  </conbody>
+</concept>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="exporting_your_templates_8cb8c0">
+  <title>Exporting your Templates</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 02, 2023"/>
+      <revised modified="Oct 02, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p> If you have access to Salesforce Data Loader, you may use it to export CIG Templates. For more details on using Data Loader, refer to <xref href="https://help.salesforce.com/s/articleView?id=000382372&amp;type=1" scope="external" format="html">Insert Files with Data Loader</xref>.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Open Salesforce Data Loader, click <b>Export All</b>.</cmd>
+      </step>
+      <step>
+        <cmd>Select Conga Quote Template (APXTCFQ__Conga_Template__c).</cmd>
+      </step>
+      <step>
+        <cmd>Click <b>Browse </b>and create a File location to export your files to. </cmd>
+      </step>
+      <step>
+        <cmd>Click <b>Extract</b>. </cmd>
+      </step>
+      <step>
+        <cmd>Use the <b>Select All Fields</b> button to select all your Template Fields and press <b>Finish</b>.</cmd>
+      </step>
+      <step>
+        <cmd>On the prompt regarding exporting all records, click <b>Yes</b>. </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

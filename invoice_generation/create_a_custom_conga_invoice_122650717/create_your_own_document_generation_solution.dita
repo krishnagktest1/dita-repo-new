@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="create_your_own_document_generation_solution_88ed8d">
+  <title>Create Your Own Document Generation Solution</title>
+  <shortdesc>If you want to create a custom document generation solution (or customize one of the Quick Starts), you can do so from the Conga Solutions tab using…</shortdesc>
+  <prolog>
+    <author type="creator">Unknown User (sapatel)</author>
+    <critdates>
+      <created date="Jun 15, 2021"/>
+      <revised modified="Jun 15, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>If you want to create a custom document generation solution (or customize one of the Quick Starts), you can do so from the Conga Solutions tab using the Conga Solution Manager. For an overview of this process, see Creating and Managing Composer Solutions.</p>
+    <p>Conga Invoice Generation for Salesforce Billing includes all of the features and functionality of Conga Composer, with the exceptions listed below.</p>
+  </conbody>
+</concept>
