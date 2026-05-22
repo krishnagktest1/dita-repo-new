@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="id-root-map">
+  <title>Adobe Sign Services September 22 Version</title>
+  <mapref href="adobe_sign_services_157581525.ditamap" navtitle="Adobe Sign Services vWinter-20"/>
+  <mapref href="about_adobe_sign_services_195698385.ditamap" navtitle="About Adobe Sign Services vDecember-21"/>
+  <mapref href="193698279.ditamap" navtitle="What&apos;s New in Adobe Sign Services Documentation vSeptember-22"/>
+  <topichead navtitle="Setting Up Adobe Sign Services">
+    <mapref href="setting_up_adobe_sign_services_143887798.ditamap"/>
+    <mapref href="installing_adobe_sign_packages_143887799.ditamap" navtitle="Installing Adobe Sign Packages"/>
+    <topichead navtitle="Post-Installation Configuration">
+      <mapref href="post_installation_configuratio_143887800.ditamap"/>
+      <mapref href="basic_customization_143887802.ditamap" navtitle="Basic Customization"/>
+      <mapref href="running_the_migration_script_143887804.ditamap" navtitle="Running the Migration Script"/>
+    </topichead>
+  </topichead>
+  <mapref href="configuring_adobe_sign_admin_s_161156677.ditamap" navtitle="Configuring Adobe Sign Admin Settings vDecember-21"/>
+  <mapref href="163938942.ditamap" navtitle="Configuring Don&apos;t Copy Opportunity Setting vDecember-21"/>
+  <mapref href="system_properties_143887888.ditamap" navtitle="System Properties vSpring-21"/>
+  <mapref href="configuring_document_storage_t_143900635.ditamap" navtitle="Configuring Document Storage Type vSummer-21"/>
+  <mapref href="customizing_action_button_208510837.ditamap" navtitle="Customizing Action Button vSeptember-22"/>
+  <mapref href="upgrading_adobe_sign_services_195693003.ditamap" navtitle="Upgrading Adobe Sign Services vSeptember-22"/>
+  <mapref href="registering_for_conga_upgrade_203495836.ditamap" navtitle="Registering for Conga Upgrade Program vSeptember-22"/>
+  <mapref href="creating_agreement_templates_143887894.ditamap" navtitle="Creating Agreement Templates vSpring-21"/>
+  <mapref href="adding_the_audit_trail_143887808.ditamap" navtitle="Adding the Audit Trail"/>
+  <mapref href="configuring_mappings_143887809.ditamap" navtitle="Configuring Mappings"/>
+  <mapref href="faqs_143887810.ditamap" navtitle="FAQs"/>
+  <mapref href="adobe_sign_services_for_admini_195696054.ditamap" navtitle="Adobe Sign Services for Administrators vSeptember-22"/>
+  <mapref href="getting_started_143887814.ditamap" navtitle="Getting Started"/>
+  <mapref href="adobe_sign_integration_life_cy_143887816.ditamap" navtitle="Adobe Sign Integration Life cycle"/>
+  <topichead navtitle="Sending for eSignature">
+    <mapref href="sending_for_esignature_143887817.ditamap"/>
+    <mapref href="adding_attachments_143887818.ditamap" navtitle="Adding Attachments"/>
+  </topichead>
+  <mapref href="selecting_attachments_and_temp_143887937.ditamap" navtitle="Selecting Attachments and Templates vSummer-21"/>
+  <mapref href="managing_adobe_sign_actions_190353539.ditamap" navtitle="Managing Adobe Sign Actions vSummer-21"/>
+  <mapref href="adobe_sign_services_for_users_154938243.ditamap" navtitle="Adobe Sign Services for Users vSummer-21"/>
+  <mapref href="about_rest_api_guide_143887969.ditamap" navtitle="About REST API Guide vSpring-21"/>
+  <mapref href="adobe_sign_services_rest_api_143887979.ditamap" navtitle="Adobe Sign Services REST API vSpring-21"/>
+  <mapref href="143887975.ditamap" navtitle="What&apos;s New in REST API Guide vSpring-21"/>
+  <mapref href="adobe_sign_services_rest_api_190352631.ditamap" navtitle="Adobe Sign Services REST API vSeptember-22"/>
+  <mapref href="adobe_sign_services_for_rest_a_154938248.ditamap" navtitle="Adobe Sign Services for REST API Developers vSummer-21"/>
+  <mapref href="adobe_sign_services_features_b_169280990.ditamap" navtitle="Adobe Sign Services Features by Release vWinter-20"/>
+  <mapref href="features_by_release_169280994.ditamap" navtitle="Features by Release vWinter-20"/>
+  <mapref href="231214789.ditamap" navtitle="Conga Customer Community &amp; Learning Center Resources vSeptember-22"/>
+</map>
