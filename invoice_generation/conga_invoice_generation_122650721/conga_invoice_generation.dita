@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="conga_invoice_generation_2c1bcc">
+  <title>Conga Invoice Generation</title>
+  <shortdesc>Conga Invoice Generation allows Salesforce Billing customers to customize and export invoices, statements, and receipts that provide a free and…</shortdesc>
+  <prolog>
+    <author type="creator">Unknown User (sapatel)</author>
+    <critdates>
+      <created date="Oct 29, 2020"/>
+      <revised modified="Oct 29, 2020"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Conga Invoice Generation allows Salesforce Billing customers to customize and export invoices, statements, and receipts that provide a free and powerful way to generate documents.
+</p>
+    <p>Select one of the following for more information.</p>
+    <ul>
+      <li><xref href="https://documentation.conga.com/display/CIGSFWIN20AG/.CIG+Release+Notes+vFebruary-23" scope="external" format="html">CIG Release Notes</xref>
+      </li>
+      <li><xref href="../about_conga_invoice_generation_208504329/about_conga_invoice_generation_vwinter20.dita">About Conga Invoice Generation</xref>
+      </li>
+      <li><xref href="../208504141/whats_new_in_cig_documentation_vfebruary23.dita">What's New in CIG Documentation</xref>
+      </li>
+      <li><xref href="../using_conga_invoice_generation_122650722/using_conga_invoice_generation.dita">Using Conga Invoice Generation</xref>
+      </li>
+      <li><xref href="../231214851/ready_to_get_started.dita">Conga Customer Community &amp; Learning Center Resources</xref>
+      </li>
+      <li><xref href="../231211771/using_conga_invoice_generation_salesforce_revenue_cloud_voctober23.dita">Using Conga Invoice Generation: Salesforce Revenue Cloud</xref>
+      </li>
+    </ul>
+  </conbody>
+</concept>

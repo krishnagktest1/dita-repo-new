@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="uploading_your_templates_8218e1">
+  <title>Uploading your Templates</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 02, 2023"/>
+      <revised modified="Oct 02, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Create a File Import CSV per the instructions found in <xref href="https://help.salesforce.com/s/articleView?id=000382372&amp;type=1" scope="external" format="html">Insert Files with Data Loader</xref>. </cmd>
+      </step>
+      <step>
+        <cmd>Ensure that the ID of the Conga Template you want to link your file to in your Success Export File exactly matches the FirstPublishLocationId column of your File Import CSV. 
+
+</cmd>
+        <info>
+          <fig>
+            <image href="../attachments/231212826/231212821.jpg"><alt></alt></image>
+          </fig>
+        </info>
+        <info>
+          <fig>
+            <image href="../attachments/231212826/231212822.jpg"><alt></alt></image>
+          </fig>
+        </info>
+      </step>
+      <step>
+        <cmd>Ensure that your file path is correct in both the VersionData and PathOnClient fields. To do this, find your Template saved on your local machine, right-click on the document and select "Copy as Path". Paste this value into the correct VersionData/PathOnClient field. 
+</cmd>
+        <info>
+          <fig>
+            <image href="../attachments/231212826/231212823.jpg"><alt></alt></image>
+          </fig>
+        </info>
+      </step>
+      <step>
+        <cmd>In Salesforce Data Loader &gt; Settings, set Batch Size to 1 and disable Use Bulk API. </cmd>
+      </step>
+      <step>
+        <cmd>Click <b>Insert</b>, enable "Show all Salesforce objects" and search for Content Version (ContentVersion). </cmd>
+      </step>
+      <step>
+        <cmd>Choose your File Import CSV, then complete mapping your fields. </cmd>
+      </step>
+      <step>
+        <cmd>On the Finish popup, click <b>Browse</b> to choose where your Results file will appear. Begin the Import.</cmd>
+      </step>
+      <step>
+        <cmd>Once the Import is complete, click <b>OK</b>. Your templates will be recreated in your Salesforce environment.</cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

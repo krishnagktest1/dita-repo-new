@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="using_conga_invoice_generation_18e7d3">
+  <title>Using Conga Invoice Generation</title>
+  <shortdesc>Conga Invoice Generation for Salesforce Billing is a Conga product that works exclusively with Salesforce Billing. It allows Salesforce Billing…</shortdesc>
+  <prolog>
+    <author type="creator">Unknown User (sapatel)</author>
+    <critdates>
+      <created date="Oct 14, 2020"/>
+      <revised modified="Oct 14, 2020"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Conga Invoice Generation for Salesforce Billing is a Conga product that works exclusively with Salesforce Billing. It allows Salesforce Billing customers to customize and export invoices, quotes, and receipts, providing a free and powerful way to generate documents.</p>
+  </conbody>
+</concept>

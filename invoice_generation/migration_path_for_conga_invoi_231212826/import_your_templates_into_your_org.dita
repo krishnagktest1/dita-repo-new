@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="import_your_templates_into_your_org_bbbd3c">
+  <title>Import your Templates into your Org.</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 02, 2023"/>
+      <revised modified="Oct 02, 2023"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>In your org, go to Object Manager and search for Conga Template (APXTConga4__Conga_Template__c)</cmd>
+      </step>
+      <step>
+        <cmd>Go to Fields and Relationships, click <b>New</b> and select Text for the field type. Give it the label "Old ID" and a Length value of 255. </cmd>
+      </step>
+      <step>
+        <cmd>Determine the Visibility of the field, ensure that at minimum System Administrators have access to the new Old ID field. It does not have to be added to the Page Layout. Click <b>Save</b>. </cmd>
+      </step>
+      <step>
+        <cmd>Copy the API name of the Field (Old_ID__c) and go to your extracted file for your Templates. </cmd>
+      </step>
+      <step>
+        <cmd>Find the ID field in the document and paste the Old_ID__c value over the ID column header. 
+</cmd>
+        <info>
+          <fig>
+            <image href="../attachments/231212826/231212819.jpg"><alt></alt></image>
+          </fig>
+        </info>
+      </step>
+      <step>
+        <cmd>Open Salesforce Data Loader, click <b>Insert</b>.</cmd>
+        <info>
+          <note type="note">
+            <p>If your template Name field contains a "-" in the label (example: CQT-0004), you may run into problems with Data Loader. To work around this, navigate to Salesforce Data Loader &gt; Settings and confirm that "Read all CSVs with UTF-8 encoding" is enabled, and remove the "-" from the "Other Delimiters for load operations". 
+It is also recommended to enable "Use Bulk API". </p>
+          </note>
+        </info>
+      </step>
+      <step>
+        <cmd>Select the Conga Template (APXTConga4__Conga_Template__c) object, then select your file to import it. </cmd>
+      </step>
+      <step>
+        <cmd>In the Mapping popup, click the <b>Create a Map</b> button, then drag and drop your fields to map them to the correct column header. Most importantly, map the Old_ID__c field to the Old_ID__c field. 
+</cmd>
+        <info>
+          <fig>
+            <image href="../attachments/231212826/231212820.jpg"><alt></alt></image>
+          </fig>
+        </info>
+      </step>
+      <step>
+        <cmd>Save your mapping to your local machine and click <b>Finish</b>. </cmd>
+      </step>
+      <step>
+        <cmd>On the Finish popup, click <b>Browse</b> to choose where your Results file will appear. Begin the Import. </cmd>
+      </step>
+      <step>
+        <cmd>Once completed, click the <b>View Successes</b> button, then click <b>Open in external program</b> to receive a new Success Export file. </cmd>
+      </step>
+    </steps>
+  </taskbody>
+</task>

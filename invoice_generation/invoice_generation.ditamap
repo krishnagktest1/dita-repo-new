@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="id-root-map">
+  <title>Invoice Generation</title>
+  <topichead navtitle="Conga Invoice Generation">
+    <mapref href="conga_invoice_generation_122650721.ditamap"/>
+    <topichead navtitle="About Conga Invoice Generation for Salesforce Billing">
+      <mapref href="about_conga_invoice_generation_122650723.ditamap"/>
+      <mapref href="about_conga_invoice_generation_208504329.ditamap" navtitle="About Conga Invoice Generation vWinter-20"/>
+    </topichead>
+    <topichead navtitle="What&apos;s New in CIG Documentation">
+      <mapref href="208504142.ditamap"/>
+      <mapref href="208504141.ditamap" navtitle="What&apos;s New in CIG Documentation vFebruary-23"/>
+    </topichead>
+    <topichead navtitle="Using Conga Invoice Generation">
+      <mapref href="using_conga_invoice_generation_122650722.ditamap"/>
+      <mapref href="getting_started_with_conga_inv_122650719.ditamap" navtitle="Getting Started with Conga Invoice Generation"/>
+      <mapref href="conga_invoice_generation_featu_122650724.ditamap" navtitle="Conga Invoice Generation Features and Functionality"/>
+      <mapref href="create_a_custom_conga_invoice_122650717.ditamap" navtitle="Create a Custom Conga Invoice Generation for Salesforce Billing Solution"/>
+      <mapref href="deploy_a_conga_invoice_generat_122650718.ditamap" navtitle="Deploy a Conga Invoice Generation for Salesforce Billing Quick Start"/>
+      <mapref href="134580777.ditamap" navtitle="Known Issue: False Expiration Warning"/>
+      <topichead navtitle="Migration Path for Conga Invoice Generation to the New Composer Package">
+        <mapref href="migration_path_for_conga_invoi_231212827.ditamap"/>
+        <mapref href="migration_path_for_conga_invoi_231212826.ditamap" navtitle="Migration Path for Conga Invoice Generation to the New Composer Package vOctober-23"/>
+      </topichead>
+    </topichead>
+    <mapref href="208504128.ditamap" navtitle="Conga Invoice Generation (CIG) vWinter-20"/>
+    <topichead navtitle="Conga Customer Community &amp; Learning Center Resources">
+      <mapref href="208504326.ditamap"/>
+      <mapref href="208504325.ditamap" navtitle="Conga Customer Community &amp; Learning Center Resources vFebruary-23"/>
+      <mapref href="231214851.ditamap" navtitle="Conga Customer Community &amp; Learning Center Resources vOctober-23"/>
+    </topichead>
+    <topichead navtitle="Using Conga Invoice Generation: Salesforce Revenue Cloud">
+      <mapref href="231211772.ditamap"/>
+      <mapref href="231211771.ditamap" navtitle="Using Conga Invoice Generation: Salesforce Revenue Cloud vOctober-23"/>
+      <topichead navtitle="About CIG: Salesforce Revenue Cloud">
+        <mapref href="231211779.ditamap"/>
+        <mapref href="231211778.ditamap" navtitle="About Conga Invoice Generation: Salesforce Revenue Cloud vOctober-23"/>
+      </topichead>
+      <topichead navtitle="CIG: Salesforce Revenue Cloud Features and Functionality">
+        <mapref href="231211786.ditamap"/>
+        <mapref href="231211785.ditamap" navtitle="Conga Invoice Generation: Salesforce Revenue Cloud Features and Functionality vOctober-23"/>
+      </topichead>
+      <topichead navtitle="Create a Custom CIG: Salesforce Revenue Cloud for Salesforce Billing Solution">
+        <mapref href="231211790.ditamap"/>
+        <mapref href="231211789.ditamap" navtitle="Create a Custom Conga Invoice Generation: Salesforce Revenue Cloud for Salesforce Billing Solution vOctober-23"/>
+      </topichead>
+    </topichead>
+  </topichead>
+</map>
