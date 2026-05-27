@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="ready_to_get_started_07fb1e">
+  <title>Ready to get started?</title>
+  <shortdesc>Log into theConga Customer Communitywith your credentials.</shortdesc>
+  <prolog>
+    <author type="creator">Sandip Patel</author>
+    <critdates>
+      <created date="Feb 01, 2023"/>
+      <revised modified="Feb 01, 2023"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Log into the <xref href="https://community.conga.com/" scope="external" format="html">Conga Customer Community</xref> with your credentials.</p>
+    <p>Not yet registered? No problem. Set up an account to receive your login credentials via our <xref href="http://community.conga.com/s/registration" scope="external" format="html">registration</xref> page.</p>
+    <p>After you log in, there are 2 ways to access the Conga Learning Center:</p>
+    <ul>
+      <li>On the main page, click the Learning Center tile.</li>
+      <li>Navigate to the “Resources” dropdown menu at the top, then click the “Learning Center” option.</li>
+    </ul>
+  </conbody>
+</concept>

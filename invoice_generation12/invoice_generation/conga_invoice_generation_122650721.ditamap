@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="map-conga_invoice_generation">
+  <title>Conga Invoice Generation</title>
+  <topicref href="conga_invoice_generation_122650721/conga_invoice_generation.dita" type="concept" navtitle="Conga Invoice Generation"/>
+</map>

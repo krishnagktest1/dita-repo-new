@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="getting_started_with_conga_invoice_generation_fbe25d">
+  <title>Getting Started with Conga Invoice Generation</title>
+  <shortdesc>To get started with Conga Invoice Generation, we recommend you deploy one of the pre-configuredQuick Starts.</shortdesc>
+  <prolog>
+    <author type="creator">Unknown User (sapatel)</author>
+    <critdates>
+      <created date="Jan 04, 2021"/>
+      <revised modified="Jan 04, 2021"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>To get started with Conga Invoice Generation, we recommend you deploy one of the pre-configured <xref href="../deploy_a_conga_invoice_generat_122650718/deploy_a_conga_invoice_generation_for_salesforce_billing_quick_start.dita">Quick Starts</xref>.</p>
+  </conbody>
+</concept>

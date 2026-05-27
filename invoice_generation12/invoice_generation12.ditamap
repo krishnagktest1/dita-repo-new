@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/map.dtd">
+<map id="id-4a685607">
+  <title>Invoice Generation12</title>
+  <mapref href="about_conga_invoice_generation_208504329.ditamap"/>
+  <mapref href="migration_path_for_conga_invoi_231212826.ditamap"/>
+  <mapref href="134580777.ditamap"/>
+  <mapref href="208504128.ditamap"/>
+  <mapref href="208504141.ditamap"/>
+  <mapref href="208504142.ditamap"/>
+  <mapref href="208504325.ditamap"/>
+  <mapref href="208504326.ditamap"/>
+  <mapref href="231211771.ditamap"/>
+  <mapref href="231211772.ditamap"/>
+  <mapref href="231211778.ditamap"/>
+  <mapref href="231211779.ditamap"/>
+  <mapref href="231211785.ditamap"/>
+  <mapref href="231211786.ditamap"/>
+  <mapref href="231211789.ditamap"/>
+  <mapref href="231211790.ditamap"/>
+  <mapref href="231214851.ditamap"/>
+  <mapref href="about_conga_invoice_generation_122650723.ditamap"/>
+  <mapref href="conga_invoice_generation_featu_122650724.ditamap"/>
+  <mapref href="conga_invoice_generation_122650721.ditamap"/>
+  <mapref href="create_a_custom_conga_invoice_122650717.ditamap"/>
+  <mapref href="deploy_a_conga_invoice_generat_122650718.ditamap"/>
+  <mapref href="getting_started_with_conga_inv_122650719.ditamap"/>
+  <mapref href="migration_path_for_conga_invoi_231212827.ditamap"/>
+  <mapref href="using_conga_invoice_generation_122650722.ditamap"/>
+</map>

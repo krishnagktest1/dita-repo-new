@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="using_conga_invoice_generation_salesforce_revenue_cloud_voctober23_628ab8">
+  <title>Using Conga Invoice Generation: Salesforce Revenue Cloud vOctober-23</title>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 17, 2023"/>
+      <revised modified="Oct 17, 2023"/>
+    </critdates>
+    <metadata>
+      <prodinfo>
+        <prodname>Using Conga Invoice Generation</prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>Starting on October 4th, completing the installation of the latest Composer package (8.263) and setting your Composer edition to “Salesforce Revenue Cloud” you can benefit from Conga Invoice Generation: Salesforce Revenue Cloud, allowing you to customize and export invoices, quotes, and receipts, providing a free and powerful way to generate documents.</p>
+    <ul>
+      <li><xref href="../231211778/about_conga_invoice_generation_salesforce_revenue_cloud_voctober23.dita">About Conga Invoice Generation: Salesforce Revenue Cloud</xref>
+      </li>
+      <li><xref href="../231211785/conga_invoice_generation_salesforce_revenue_cloud_features_and_functionality_voctober23.dita">Conga Invoice Generation: Salesforce Revenue Cloud Features and Functionality</xref>
+      </li>
+      <li><xref href="../231211789/create_your_own_document_generation_solution.dita">Create a Custom Conga Invoice Generation: Salesforce Revenue Cloud for Salesforce Billing Solution</xref>
+      </li>
+    </ul>
+  </conbody>
+</concept>

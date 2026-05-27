@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/topic.dtd">
+<topic id="example_27fb24">
+  <title>Example</title>
+  <shortdesc>Original Solution:</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 02, 2023"/>
+      <revised modified="Oct 02, 2023"/>
+    </critdates>
+  </prolog>
+  <body>
+    <p>Original Solution:</p>
+    <codeblock>/apex/csfb__Conga_Composer?SolMgr=1
+&amp;serverUrl={!API.Partner_Server_URL_370}
+&amp;userName={!$User.Username}
+&amp;Id={!blng__Invoice__c.Id}</codeblock>
+    <p>Modified Solution for new package:</p>
+    <codeblock>/apex/APXTConga4__Conga_Composer?SolMgr=1
+&amp;serverUrl={!API.Partner_Server_URL_370}
+&amp;userName={!$User.Username}
+&amp;Id={!blng__Invoice__c.Id}</codeblock>
+  </body>
+</topic>

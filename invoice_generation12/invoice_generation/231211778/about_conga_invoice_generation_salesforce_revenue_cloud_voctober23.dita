@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="about_conga_invoice_generation_salesforce_revenue_cloud_voctober23_cb2e4c">
+  <title>About Conga Invoice Generation: Salesforce Revenue Cloud vOctober-23</title>
+  <shortdesc>Conga Invoice Generation for Salesforce Billing is a Conga product that works exclusively with Salesforce Billing. It allows Salesforce Billing…</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Dec 01, 2023"/>
+      <revised modified="Dec 01, 2023"/>
+    </critdates>
+    <metadata>
+      <prodinfo>
+        <prodname>About Conga Invoice Generation</prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>Conga Invoice Generation for Salesforce Billing is a Conga product that works exclusively with Salesforce Billing. It allows Salesforce Billing customers to customize and export invoices, statements, and receipts that provide a free and powerful way to generate documents.</p>
+    <p>
+      <b>Included Packages:</b>
+    </p>
+    <p>Conga Invoice Generation customers need to install the following packages:</p>
+    <ul>
+      <li>Conga Composer:Click this <xref href="https://appexchange.salesforce.com/appxListingDetail?listingId=a0N300000016b7FEAQ" scope="external" format="html">link</xref> to access the Conga Composer AppExchange listing.Click <b>Get It Now</b> and choose whether to install in Production or Sandbox.Agree to the terms and conditions and click <b>Confirm</b> and Install.Select <b>Install for All Users</b> and click <b>Install</b>.Agree to grant access to third-party web sites and click <b>Continue</b>. </li>
+      <li>Conga Batch. For more information, refer to <xref href="https://documentation.conga.com/display/COMPOSER/.Conga+Batch+vWinter-20" scope="external" format="html">Conga Batch</xref> product documentation.</li>
+      <li>Conga Trigger. For more information, refer to <xref href="https://documentation.conga.com/display/COMPOSER/.Conga+Trigger+vWinter-20" scope="external" format="html">Conga Trigger</xref> product documentation. </li>
+    </ul>
+    <p>
+      <b>What are the Limitations?</b>
+    </p>
+    <p>Conga Invoice Generation for Salesforce Billing includes all of the features and functionality of Conga Composer with the following exceptions:</p>
+    <ul>
+      <li>Customers can only generate documents from the objects within the Salesforce Billing installed package (those with the blng prefix).</li>
+      <li>Word and HTML Email are the only supported template types.</li>
+      <li>Email and PDF are the only output file types.</li>
+      <li>Up to 1,000 free invoices per month.</li>
+    </ul>
+  </conbody>
+</concept>

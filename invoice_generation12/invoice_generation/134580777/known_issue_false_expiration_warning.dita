@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="known_issue_false_expiration_warning_3dd33a">
+  <title>Known Issue: False Expiration Warning</title>
+  <shortdesc>Known Issue</shortdesc>
+  <prolog>
+    <author type="creator">Anand Mehta</author>
+    <critdates>
+      <created date="Jun 15, 2021"/>
+      <revised modified="Jun 15, 2021"/>
+    </critdates>
+    <metadata>
+      <prodinfo>
+        <prodname>Known Issue</prodname>
+      </prodinfo>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>
+      <b>Known Issue</b>
+    </p>
+    <p>This known issue only occurs in Conga's classic user interface. It does not appear when using the Lightning Component.</p>
+    <p>A false expiration warning appears when launching Conga Quote Generation and Conga Invoice Generation solutions in Salesforce. Despite the expiration warning displaying in the Composer user interface, it will not prevent users from generating documents.</p>
+    <p>
+      <b>Resolution</b>
+    </p>
+    <p>Use one of the options below to resolve the false expiration message:</p>
+    <ul>
+      <li>Use the <xref href="https://documentation.conga.com/display/COMPOSER/.DS7+vOctober-23" scope="external" format="html">DS7</xref> parameter and run the solution in background mode. This prevents the false expiration message from displaying when the solution is launched.</li>
+      <li>Use the Lightning Component instead of a button or link. The false expiration message does not occur when using the Lightning Component.</li>
+      <li>Instruct your Salesforce users to ignore the false expiration message.</li>
+    </ul>
+  </conbody>
+</concept>

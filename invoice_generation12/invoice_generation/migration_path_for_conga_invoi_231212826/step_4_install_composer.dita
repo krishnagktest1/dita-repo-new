@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/concept.dtd">
+<concept id="step_4_install_composer_d63dda">
+  <title>Step 4: Install Composer</title>
+  <shortdesc>Refer toInstalling Conga Composerfor specifics on the installation process for Composer.</shortdesc>
+  <prolog>
+    <author type="creator">Joseph Quick</author>
+    <critdates>
+      <created date="Oct 02, 2023"/>
+      <revised modified="Oct 02, 2023"/>
+    </critdates>
+  </prolog>
+  <conbody>
+    <p>Refer to <xref href="https://documentation.conga.com/composer/latest/salesforce/installing-composer-143198466.html" scope="external" format="html">Installing Conga Composer</xref> for specifics on the installation process for Composer. </p>
+    <p>After uninstalling the CIG package and installing the Composer package successfully, recreate all solutions, queries, and templates in the new package.</p>
+    <p>Update the namespace for any solutions using the CIG namespace to the Composer namespace for all solutions leveraging a VisualForce page for launching Composer.</p>
+  </conbody>
+</concept>

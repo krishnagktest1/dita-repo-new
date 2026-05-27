@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "https://docs.oasis-open.org/dita/v1.3/os/part2-tech-content/dtd/technicalContent/dtd/task.dtd">
+<task id="deploy_a_conga_invoice_generation_for_salesforce_billing_quick_start_559272">
+  <title>Deploy a Conga Invoice Generation for Salesforce Billing Quick Start</title>
+  <prolog>
+    <author type="creator">Unknown User (sapatel)</author>
+    <critdates>
+      <created date="Oct 14, 2020"/>
+      <revised modified="Oct 14, 2020"/>
+    </critdates>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>How to deploy the Conga Invoice Automation for Salesforce Quote to Cash Conga Composer Starter Pack.</p>
+      <p>
+        <b>What Quick Starts are Available?</b>
+      </p>
+      <p>Quick Starts include all of the components needed for a document generation solution. The purpose of a Quick Start is to help you get up-and-running quickly with a pre-configured template and pre-determined data sources.</p>
+      <p>The QuickStart solutions for Conga Invoice Generation for Salesforce Billing include:</p>
+      <ul>
+        <li>Account Statement</li>
+        <li>Create Receipt</li>
+        <li>Create Credit Memo</li>
+        <li>Create Debit Memo</li>
+        <li>Generate Invoice</li>
+      </ul>
+      <p>
+        <b>How Do You Deploy a QuickStart?</b>
+      </p>
+      <p>To deploy a Quick Start, follow these steps:</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>When installing Conga Invoice Generation, select Install for All Users.</cmd>
+      </step>
+      <step>
+        <cmd>Select Conga Invoice Generation from the App dropdown.</cmd>
+      </step>
+      <step>
+        <cmd>Click the Conga Quick Start tab.</cmd>
+      </step>
+      <step>
+        <cmd>Select the Quick Start you want to use.</cmd>
+      </step>
+      <step>
+        <cmd>Click Go to Page Layouts.</cmd>
+      </step>
+      <step>
+        <cmd>Add the newly created Conga Invoice Generation button to the Page layout and click Save.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>You will be prompted to enable Remote Sites when you select the QuickStart. You must do this in order for Conga Invoice Generation to be able to create the button. Also, you must configure Configure Composer as a Connected App before using the solution.</p>
+    </result>
+  </taskbody>
+</task>
